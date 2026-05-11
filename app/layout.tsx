@@ -73,7 +73,7 @@ export default function RootLayout({
             src="/hero/screen.png"
             alt="Hero Game Background"
             fill
-            className="object-cover object-center opacity-100 mix-blend-screen"
+            className="object-cover object-center opacity-70 mix-blend-screen"
             priority
           />
           {/* Ethereal Tech Overlays - Reduced for better visibility */}
