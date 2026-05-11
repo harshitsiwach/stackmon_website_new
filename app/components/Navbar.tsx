@@ -47,7 +47,7 @@ export function Navbar() {
         {/* CTA + Mobile toggle */}
         <div className="flex items-center gap-4">
           <a
-            href="https://stackmon.fun"
+            href="https://x.com/0xUgly/status/2052559122319786417?s=20"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex btn-primary !py-2.5 !px-5 !text-sm"
@@ -94,7 +94,7 @@ export function Navbar() {
             </Link>
           ))}
           <a
-            href="https://stackmon.fun"
+            href="https://x.com/0xUgly/status/2052559122319786417?s=20"
             target="_blank"
             rel="noopener noreferrer"
             className="block mt-3 btn-primary text-center !text-sm"

@@ -85,7 +85,7 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 animate-slide-up" style={{ animationDelay: "400ms" }}>
-                <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="btn-primary">
+                <a href="https://x.com/0xUgly/status/2052559122319786417?s=20" target="_blank" rel="noopener noreferrer" className="btn-primary">
                   <span className="flex items-center gap-2">
                     <GamepadIcon className="w-5 h-5" />
                     Play Now
@@ -459,7 +459,7 @@ export default function Home() {
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <a
-                      href="https://stackmon.fun"
+                      href="https://x.com/0xUgly/status/2052559122319786417?s=20"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-primary"
@@ -503,7 +503,7 @@ export default function Home() {
                   <div>
                     <h4 className="text-sm font-semibold text-foreground mb-3">Product</h4>
                     <div className="flex flex-col gap-2">
-                      <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">Play Game</a>
+                      <a href="https://x.com/0xUgly/status/2052559122319786417?s=20" target="_blank" rel="noopener noreferrer" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">Play Game</a>
                       <Link href="/agents" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">AI Agents</Link>
                     </div>
                   </div>

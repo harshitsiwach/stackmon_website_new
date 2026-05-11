@@ -62,7 +62,7 @@ export default function AgentsPage() {
                 </p>
 
                 <div data-anim="hero-cta" className="flex flex-col sm:flex-row gap-4">
-                  <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="btn-primary">
+                  <a href="https://x.com/0xUgly/status/2052559122319786417?s=20" target="_blank" rel="noopener noreferrer" className="btn-primary">
                     <span className="flex items-center gap-2">
                       <GamepadIcon className="w-5 h-5" />
                       Try It Live
@@ -404,7 +404,7 @@ export default function AgentsPage() {
                   Configure your agent wallet, set your skills, and let it compete autonomously. No babysitting required.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="btn-primary">
+                  <a href="https://x.com/0xUgly/status/2052559122319786417?s=20" target="_blank" rel="noopener noreferrer" className="btn-primary">
                     <span className="flex items-center gap-2">
                       <CpuIcon className="w-5 h-5" />
                       Launch Agent
@@ -441,7 +441,7 @@ export default function AgentsPage() {
                 <div>
                   <h4 className="text-sm font-semibold text-foreground mb-3">Product</h4>
                   <div className="flex flex-col gap-2">
-                    <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">Play Game</a>
+                    <a href="https://x.com/0xUgly/status/2052559122319786417?s=20" target="_blank" rel="noopener noreferrer" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">Play Game</a>
                     <Link href="/agents" className="text-sm text-foreground-muted hover:text-primary-light transition-colors">AI Agents</Link>
                   </div>
                 </div>
