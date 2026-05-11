@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import {
@@ -14,15 +13,17 @@ import {
   GamepadIcon,
   CoinsIcon,
 } from "../components/Icons";
+import AgentsAnimations from "./AgentsAnimations";
 
 export const metadata: Metadata = {
   title: "AI Agents | StackMon — Autonomous Gameplay & Payments",
   description:
-    "Deploy an autonomous AI agent that plays StackMon 24/7, signs Solana transactions, and manages micro-payments via MPP — all without human intervention.",
+    "Deploy an autonomous AI agent that plays StackMon 24/7, signs Solana transactions via MPP and MagicBlock — all without human intervention.",
 };
 
 export default function AgentsPage() {
   return (
+    <AgentsAnimations>
     <div className="relative z-10 min-h-screen font-sans">
       <main className="block">
         {/* ====== HERO ====== */}
@@ -43,24 +44,24 @@ export default function AgentsPage() {
 
             <div className="flex flex-col lg:flex-row items-center gap-14">
               <div className="flex-1 max-w-xl">
-                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm text-foreground-muted mb-6">
+                <div data-anim="hero-badge" className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm text-foreground-muted mb-6">
                   <CpuIcon className="w-4 h-4 text-accent" />
                   <span>Autonomous Agent Mode</span>
                 </div>
 
-                <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-tight">
+                <h1 data-anim="hero-title" className="text-4xl md:text-6xl font-bold mb-6 tracking-tight leading-tight">
                   Let Your AI<br />
                   <span className="gradient-text">Play For You</span>
                 </h1>
 
-                <p className="text-lg text-foreground-muted leading-relaxed mb-8">
+                <p data-anim="hero-desc" className="text-lg text-foreground-muted leading-relaxed mb-8">
                   StackMon&apos;s autonomous agent connects to the Unity WebGL game via
-                  long-polling, executes predefined gameplay skills, and automatically
-                  signs &amp; broadcasts Solana transactions — running 24/7 without
-                  human intervention.
+                  long-polling, executes gameplay skills, and signs Solana transactions
+                  through MPP micro-payments and MagicBlock private ephemeral rollups
+                  — running 24/7 without human intervention.
                 </p>
 
-                <div className="flex flex-col sm:flex-row gap-4">
+                <div data-anim="hero-cta" className="flex flex-col sm:flex-row gap-4">
                   <a href="https://stackmon.fun" target="_blank" rel="noopener noreferrer" className="btn-primary">
                     <span className="flex items-center gap-2">
                       <GamepadIcon className="w-5 h-5" />
@@ -74,7 +75,7 @@ export default function AgentsPage() {
               </div>
 
               {/* Hero Animated Workflow Visual */}
-              <div className="flex-1">
+              <div className="flex-1" data-anim="hero-visual">
                 <div className="relative w-full aspect-square md:aspect-[4/3] rounded-2xl glass-card overflow-hidden glow-primary flex items-center justify-center p-8 border border-primary/20">
                   <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/10" />
                   
@@ -132,7 +133,7 @@ export default function AgentsPage() {
         <section className="py-24 px-6 relative z-10" id="how-it-works">
           <div className="section-divider mb-24" />
           <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
+            <div data-anim="section-header" className="text-center mb-16">
               <p className="text-sm uppercase tracking-widest text-accent mb-3 font-medium">Architecture</p>
               <h2 className="text-3xl md:text-5xl font-bold mb-5">
                 How the Agent <span className="gradient-text">Works</span>
@@ -145,7 +146,7 @@ export default function AgentsPage() {
             {/* Timeline steps */}
             <div className="relative">
               {/* Vertical line */}
-              <div className="absolute left-6 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary/30 via-secondary/20 to-transparent hidden md:block" />
+              <div data-anim="timeline-line" className="absolute left-6 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary/30 via-secondary/20 to-transparent hidden md:block" />
 
               {[
                 {
@@ -165,9 +166,9 @@ export default function AgentsPage() {
                 {
                   step: "03",
                   title: "Sign & Broadcast Transactions",
-                  desc: "The agent uses its own Solana wallet (configured via AGENT_WALLET_PRIVATE_KEY) to sign and broadcast micro-payment transactions through the Solana MPP SDK. No human approval needed.",
+                  desc: "The agent uses its Solana wallet to sign transactions through both the MPP SDK for micro-payments and MagicBlock for private ephemeral rollups — handling rewards, transfers, and match entries autonomously.",
                   icon: <WalletIcon className="w-6 h-6 text-accent" />,
-                  detail: "agent-mpp.ts — auto-signs via @solana/mpp",
+                  detail: "MPP + MagicBlock — dual transaction layer",
                 },
                 {
                   step: "04",
@@ -177,19 +178,27 @@ export default function AgentsPage() {
                   detail: "Reactive loop — zero downtime",
                 },
               ].map((item, i) => (
-                <div key={i} className={`relative flex flex-col md:flex-row items-start gap-6 mb-12 last:mb-0 ${i % 2 === 1 ? "md:flex-row-reverse" : ""}`}>
+                <div key={i} data-anim="step-card" className={`relative flex flex-col md:flex-row items-start gap-6 mb-12 last:mb-0 ${i % 2 === 1 ? "md:flex-row-reverse" : ""}`}>
                   {/* Step card */}
                   <div className={`flex-1 ${i % 2 === 1 ? "md:text-right" : ""}`}>
-                    <div className="glass-card rounded-2xl p-7 relative group">
-                      <div className="absolute top-5 right-5 text-4xl font-bold text-primary/5 group-hover:text-primary/10 transition-colors">
+                    <div className="glass-card rounded-2xl p-7 relative group overflow-hidden hover:border-primary/30 transition-all duration-300 hover:shadow-[0_0_30px_rgba(139,124,255,0.1)]">
+                      {/* Step Number Background Watermark */}
+                      <div className="absolute -bottom-6 -right-4 text-8xl md:text-9xl font-black text-primary/5 group-hover:text-primary/10 transition-colors pointer-events-none select-none z-0">
                         {item.step}
                       </div>
-                      <div className={`icon-container mb-4 ${i % 2 === 1 ? "md:ml-auto" : ""}`}>
-                        {item.icon}
+                      
+                      {/* Card Content */}
+                      <div className="relative z-10">
+                        <div className={`icon-container mb-6 ${i % 2 === 1 ? "md:ml-auto" : ""}`}>
+                          {item.icon}
+                        </div>
+                        <h3 className="text-2xl font-bold text-foreground mb-3">{item.title}</h3>
+                        <p className="text-foreground-muted leading-relaxed mb-5">{item.desc}</p>
+                        <div className={`inline-block px-3 py-1.5 rounded-lg bg-secondary/10 border border-secondary/20 text-xs font-mono text-secondary ${i % 2 === 1 ? "md:float-right" : ""}`}>
+                          {item.detail}
+                        </div>
+                        {i % 2 === 1 && <div className="clear-both" />}
                       </div>
-                      <h3 className="text-xl font-semibold text-foreground mb-3">{item.title}</h3>
-                      <p className="text-foreground-muted leading-relaxed mb-3">{item.desc}</p>
-                      <div className="text-xs font-mono text-secondary/70">{item.detail}</div>
                     </div>
                   </div>
 
@@ -210,7 +219,7 @@ export default function AgentsPage() {
           <div className="max-w-5xl mx-auto">
             <div className="flex flex-col lg:flex-row items-center gap-16">
               {/* Payment Visual - Animated Flow */}
-              <div className="flex-1">
+              <div className="flex-1" data-anim="payment-visual">
                 <div className="relative w-full aspect-video rounded-2xl glass-card overflow-hidden glow-secondary flex items-center justify-center border border-secondary/20 p-6 md:p-8">
                   <div className="absolute inset-0 bg-gradient-to-tr from-secondary/10 via-transparent to-accent/10" />
                   
@@ -265,16 +274,16 @@ export default function AgentsPage() {
               </div>
 
               {/* Content */}
-              <div className="flex-1 max-w-lg">
+              <div className="flex-1 max-w-lg" data-anim="payment-content">
                 <p className="text-sm uppercase tracking-widest text-secondary mb-3 font-medium">Agent Payments</p>
                 <h2 className="text-3xl md:text-5xl font-bold mb-6">
-                  Auto-Funded via<br />
-                  <span className="gradient-text">Solana MPP</span>
+                  Dual-Layer<br />
+                  <span className="gradient-text">Transactions</span>
                 </h2>
                 <p className="text-foreground-muted text-lg mb-8 leading-relaxed">
-                  The agent automatically handles all micro-payment flows.
-                  When an API endpoint returns <code className="text-secondary">HTTP 402 Payment Required</code>,
-                  the agent signs the transaction with its wallet and retries — all in milliseconds.
+                  The agent handles payments through two channels: Solana MPP for
+                  <code className="text-secondary"> HTTP 402</code> micro-payment flows,
+                  and MagicBlock private ephemeral rollups for reward transfers and match settlements.
                 </p>
 
                 {/* Code example */}
@@ -290,8 +299,8 @@ export default function AgentsPage() {
                 <div className="space-y-3">
                   {[
                     { icon: <ShieldIcon className="w-4 h-4" />, text: "Private key never leaves the server" },
-                    { icon: <BoltIcon className="w-4 h-4" />, text: "Devnet SOL — zero real money risk" },
-                    { icon: <CoinsIcon className="w-4 h-4" />, text: "Micro-transactions per action, not subscriptions" },
+                    { icon: <BoltIcon className="w-4 h-4" />, text: "MPP micro-payments + MagicBlock rollups" },
+                    { icon: <CoinsIcon className="w-4 h-4" />, text: "Per-action fees, not subscriptions" },
                   ].map((item, i) => (
                     <div key={i} className="flex items-center gap-3 text-sm text-foreground-muted">
                       <div className="text-primary-light">{item.icon}</div>
@@ -308,7 +317,7 @@ export default function AgentsPage() {
         <section className="py-24 px-6 relative z-10">
           <div className="section-divider mb-24" />
           <div className="max-w-5xl mx-auto">
-            <div className="text-center mb-16">
+            <div data-anim="section-header" className="text-center mb-16">
               <p className="text-sm uppercase tracking-widest text-primary-light mb-3 font-medium">Stack</p>
               <h2 className="text-3xl md:text-5xl font-bold mb-5">
                 Built With <span className="gradient-text">Modern Tools</span>
@@ -317,16 +326,18 @@ export default function AgentsPage() {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
-                { title: "Unity WebGL", desc: "Game runs in-browser via a WebGL build. No downloads.", icon: <GamepadIcon className="w-5 h-5 text-primary-light" /> },
-                { title: "@solana/mpp", desc: "Solana MPP SDK for 402 Payment Required micro-transaction flows.", icon: <CoinsIcon className="w-5 h-5 text-secondary" /> },
-                { title: "Solana Wallets", desc: "Phantom, Solflare & more via @solana/wallet-adapter-react.", icon: <WalletIcon className="w-5 h-5 text-accent" /> },
-                { title: "Redis Sessions", desc: "Persistent state via Redis Cloud between backend, agent & Unity.", icon: <LinkIcon className="w-5 h-5 text-primary-light" /> },
-                { title: "Next.js 15+", desc: "App Router with API routes for agent, game, skills & sessions.", icon: <BoltIcon className="w-5 h-5 text-secondary" /> },
-                { title: "Long-Polling Bridge", desc: "Reactive proxy.ts handles CORS & dynamic port routing for Unity.", icon: <RepeatIcon className="w-5 h-5 text-accent" /> },
+                { title: "Unity WebGL", desc: "Game runs in-browser via a WebGL build. No downloads.", icon: <GamepadIcon className="w-6 h-6 text-primary-light" />, theme: "bg-primary-light/10 border-primary-light/20 text-primary-light" },
+                { title: "@solana/mpp", desc: "Solana MPP SDK for 402 Payment Required micro-transaction flows.", icon: <CoinsIcon className="w-6 h-6 text-secondary" />, theme: "bg-secondary/10 border-secondary/20 text-secondary" },
+                { title: "MagicBlock", desc: "Private ephemeral rollups for reward transfers, match settlements, and on-chain game actions.", icon: <ShieldIcon className="w-6 h-6 text-accent" />, theme: "bg-accent/10 border-accent/20 text-accent" },
+                { title: "Solana Wallets", desc: "Phantom, Solflare & more via @solana/wallet-adapter-react.", icon: <WalletIcon className="w-6 h-6 text-primary-light" />, theme: "bg-primary-light/10 border-primary-light/20 text-primary-light" },
+                { title: "Redis Sessions", desc: "Persistent state via Redis Cloud between backend, agent & Unity.", icon: <LinkIcon className="w-6 h-6 text-secondary" />, theme: "bg-secondary/10 border-secondary/20 text-secondary" },
+                { title: "Next.js 15+", desc: "App Router with API routes for agent, game, skills & sessions.", icon: <BoltIcon className="w-6 h-6 text-accent" />, theme: "bg-accent/10 border-accent/20 text-accent" },
               ].map((item, i) => (
-                <div key={i} className="glass-card rounded-xl p-6 group">
-                  <div className="icon-container mb-4 !w-10 !h-10 !rounded-xl">{item.icon}</div>
-                  <h3 className="font-semibold text-foreground mb-2">{item.title}</h3>
+                <div key={i} data-anim="tech-card" className="glass-card rounded-2xl p-7 group hover:-translate-y-1 transition-all duration-300 hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] hover:border-primary/30">
+                  <div className={`w-14 h-14 rounded-xl flex items-center justify-center mb-6 ${item.theme}`}>
+                    {item.icon}
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground mb-3">{item.title}</h3>
                   <p className="text-sm text-foreground-muted leading-relaxed">{item.desc}</p>
                 </div>
               ))}
@@ -338,7 +349,7 @@ export default function AgentsPage() {
         <section className="py-24 px-6 relative z-10">
           <div className="section-divider mb-24" />
           <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-16">
+            <div data-anim="section-header" className="text-center mb-16">
               <p className="text-sm uppercase tracking-widest text-secondary mb-3 font-medium">API Surface</p>
               <h2 className="text-3xl md:text-5xl font-bold mb-5">
                 Agent <span className="gradient-text">Endpoints</span>
@@ -357,16 +368,16 @@ export default function AgentsPage() {
                 { method: "GET", path: "/api/session", desc: "Redis-backed session state (agent ↔ Unity bridge)" },
                 { method: "GET", path: "/api/player", desc: "Player records, stats, and match history" },
               ].map((route, i) => (
-                <div key={i} className="glass-card rounded-xl px-6 py-4 flex items-center gap-4 group">
-                  <span className={`font-mono text-xs font-bold px-2.5 py-1 rounded-md ${
+                <div key={i} data-anim="api-row" className="glass-card rounded-xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4 group hover:border-primary/30 transition-colors duration-300">
+                  <span className={`font-mono text-xs font-bold px-3 py-1.5 rounded-md self-start sm:self-auto ${
                     route.method === "POST"
-                      ? "bg-accent/10 text-accent border border-accent/20"
-                      : "bg-secondary/10 text-secondary border border-secondary/20"
+                      ? "bg-accent/15 text-accent border border-accent/30 shadow-[0_0_10px_rgba(255,107,157,0.2)]"
+                      : "bg-secondary/15 text-secondary border border-secondary/30 shadow-[0_0_10px_rgba(0,245,212,0.2)]"
                   }`}>
                     {route.method}
                   </span>
-                  <code className="text-sm font-mono text-primary-light">{route.path}</code>
-                  <span className="text-sm text-foreground-muted hidden sm:inline">— {route.desc}</span>
+                  <code className="text-sm font-mono text-primary-light bg-primary/5 px-2 py-1 rounded">{route.path}</code>
+                  <span className="text-sm text-foreground-muted sm:ml-auto">— {route.desc}</span>
                 </div>
               ))}
             </div>
@@ -376,7 +387,7 @@ export default function AgentsPage() {
         {/* ====== CTA ====== */}
         <section className="py-24 px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <div className="glass-card rounded-3xl p-12 md:p-16 relative overflow-hidden">
+            <div data-anim="cta-block" className="glass-card rounded-3xl p-12 md:p-16 relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5" />
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-px bg-gradient-to-r from-transparent via-accent/40 to-transparent" />
 
@@ -450,5 +461,6 @@ export default function AgentsPage() {
         </footer>
       </main>
     </div>
+    </AgentsAnimations>
   );
 }

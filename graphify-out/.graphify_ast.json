@@ -1,52 +1,52 @@
 {
   "nodes": [
     {
-      "id": "eslint_config_mjs",
+      "id": "d_code_nextjs_stackmon_stackmon_web_eslint_config_mjs",
       "label": "eslint.config.mjs",
       "file_type": "code",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L1"
     },
     {
       "id": "stackmon_web_eslint_config_eslintconfig",
       "label": "eslintConfig",
       "file_type": "code",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L5"
     },
     {
-      "id": "next_env_d_ts",
+      "id": "d_code_nextjs_stackmon_stackmon_web_next_env_d_ts",
       "label": "next-env.d.ts",
       "file_type": "code",
-      "source_file": "next-env.d.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next-env.d.ts",
       "source_location": "L1"
     },
     {
-      "id": "next_config_ts",
+      "id": "d_code_nextjs_stackmon_stackmon_web_next_config_ts",
       "label": "next.config.ts",
       "file_type": "code",
-      "source_file": "next.config.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next.config.ts",
       "source_location": "L1"
     },
     {
       "id": "stackmon_web_next_config_nextconfig",
       "label": "nextConfig",
       "file_type": "code",
-      "source_file": "next.config.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next.config.ts",
       "source_location": "L3"
     },
     {
-      "id": "postcss_config_mjs",
+      "id": "d_code_nextjs_stackmon_stackmon_web_postcss_config_mjs",
       "label": "postcss.config.mjs",
       "file_type": "code",
-      "source_file": "postcss.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\postcss.config.mjs",
       "source_location": "L1"
     },
     {
       "id": "stackmon_web_postcss_config_config",
       "label": "config",
       "file_type": "code",
-      "source_file": "postcss.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\postcss.config.mjs",
       "source_location": "L1"
     },
     {
@@ -118,118 +118,6 @@
       "file_type": "code",
       "source_file": "app\\components\\Icons.tsx",
       "source_location": "L1"
-    },
-    {
-      "id": "components_icons_stackicon",
-      "label": "StackIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L3"
-    },
-    {
-      "id": "components_icons_bolticon",
-      "label": "BoltIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L13"
-    },
-    {
-      "id": "components_icons_sparklesicon",
-      "label": "SparklesIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L21"
-    },
-    {
-      "id": "components_icons_trophyicon",
-      "label": "TrophyIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L30"
-    },
-    {
-      "id": "components_icons_cpuicon",
-      "label": "CpuIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L43"
-    },
-    {
-      "id": "components_icons_walleticon",
-      "label": "WalletIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L53"
-    },
-    {
-      "id": "components_icons_shieldicon",
-      "label": "ShieldIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L63"
-    },
-    {
-      "id": "components_icons_globeicon",
-      "label": "GlobeIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L72"
-    },
-    {
-      "id": "components_icons_clockicon",
-      "label": "ClockIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L81"
-    },
-    {
-      "id": "components_icons_arrowrighticon",
-      "label": "ArrowRightIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L90"
-    },
-    {
-      "id": "components_icons_gamepadicon",
-      "label": "GamepadIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L98"
-    },
-    {
-      "id": "components_icons_coinsicon",
-      "label": "CoinsIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L110"
-    },
-    {
-      "id": "components_icons_zapicon",
-      "label": "ZapIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L121"
-    },
-    {
-      "id": "components_icons_brainicon",
-      "label": "BrainIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L129"
-    },
-    {
-      "id": "components_icons_linkicon",
-      "label": "LinkIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L138"
-    },
-    {
-      "id": "components_icons_repeaticon",
-      "label": "RepeatIcon()",
-      "file_type": "code",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L147"
     },
     {
       "id": "app_components_navbar_tsx",
@@ -311,79 +199,79 @@
   ],
   "edges": [
     {
-      "source": "eslint_config_mjs",
+      "source": "d_code_nextjs_stackmon_stackmon_web_eslint_config_mjs",
       "target": "config",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L1",
       "weight": 1.0
     },
     {
-      "source": "eslint_config_mjs",
+      "source": "d_code_nextjs_stackmon_stackmon_web_eslint_config_mjs",
       "target": "core_web_vitals",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L2",
       "weight": 1.0
     },
     {
-      "source": "eslint_config_mjs",
+      "source": "d_code_nextjs_stackmon_stackmon_web_eslint_config_mjs",
       "target": "typescript",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L3",
       "weight": 1.0
     },
     {
-      "source": "eslint_config_mjs",
+      "source": "d_code_nextjs_stackmon_stackmon_web_eslint_config_mjs",
       "target": "stackmon_web_eslint_config_eslintconfig",
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "eslint.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\eslint.config.mjs",
       "source_location": "L5",
       "weight": 1.0
     },
     {
-      "source": "next_env_d_ts",
-      "target": "d_code_nextjs_stackmon_stackmon_web_next_types_routes_d_ts",
+      "source": "d_code_nextjs_stackmon_stackmon_web_next_env_d_ts",
+      "target": "d_code_nextjs_stackmon_stackmon_web_next_dev_types_routes_d_ts",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "next-env.d.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next-env.d.ts",
       "source_location": "L3",
       "weight": 1.0
     },
     {
-      "source": "next_config_ts",
+      "source": "d_code_nextjs_stackmon_stackmon_web_next_config_ts",
       "target": "next",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "next.config.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next.config.ts",
       "source_location": "L1",
       "weight": 1.0
     },
     {
-      "source": "next_config_ts",
+      "source": "d_code_nextjs_stackmon_stackmon_web_next_config_ts",
       "target": "stackmon_web_next_config_nextconfig",
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "next.config.ts",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\next.config.ts",
       "source_location": "L3",
       "weight": 1.0
     },
     {
-      "source": "postcss_config_mjs",
+      "source": "d_code_nextjs_stackmon_stackmon_web_postcss_config_mjs",
       "target": "stackmon_web_postcss_config_config",
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "postcss.config.mjs",
+      "source_file": "D:\\Code\\Nextjs\\stackmon\\stackmon_web\\postcss.config.mjs",
       "source_location": "L1",
       "weight": 1.0
     },
@@ -419,7 +307,7 @@
     },
     {
       "source": "app_layout_tsx",
-      "target": "d_code_nextjs_stackmon_stackmon_web_app_globals_css",
+      "target": "d_code_nextjs_stackmon_deployed_stackmon_web_app_globals_css",
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -819,150 +707,6 @@
       "confidence": "EXTRACTED",
       "source_file": "app\\agents\\page.tsx",
       "source_location": "L18",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_stackicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L3",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_bolticon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_sparklesicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L21",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_trophyicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L30",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_cpuicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L43",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_walleticon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L53",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_shieldicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L63",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_globeicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L72",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_clockicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L81",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_arrowrighticon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L90",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_gamepadicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L98",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_coinsicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L110",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_zapicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L121",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_brainicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L129",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_linkicon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L138",
-      "weight": 1.0
-    },
-    {
-      "source": "app_components_icons_tsx",
-      "target": "components_icons_repeaticon",
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app\\components\\Icons.tsx",
-      "source_location": "L147",
       "weight": 1.0
     },
     {

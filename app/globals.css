@@ -202,24 +202,24 @@ div {
   border-radius: 32px;
   box-shadow:
     0 10px 40px rgba(139, 92, 246, 0.05),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .glass-card:hover {
   transform: translateY(-4px);
   box-shadow:
-    0 20px 50px rgba(139, 92, 246, 0.1),
-    0 0 0 2px rgba(255, 255, 255, 0.5),
-    inset 0 1px 0 rgba(255, 255, 255, 1);
+    0 20px 50px rgba(139, 92, 246, 0.12),
+    0 0 0 1px rgba(128, 131, 255, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 .glass-nav {
-  background: rgba(255, 255, 255, 0.6);
+  background: rgba(11, 19, 38, 0.7);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
   border-bottom: 1px solid var(--border-glass);
-  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
 }
 
 /* ═══════════════════════════════════════════════════════
@@ -326,7 +326,7 @@ div {
 }
 
 .btn-secondary:hover {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(128, 131, 255, 0.1);
   border-color: rgba(139, 92, 246, 0.4);
   transform: translateY(-3px);
   box-shadow: 0 8px 24px rgba(139, 92, 246, 0.15);
@@ -516,25 +516,25 @@ div {
    CODE BLOCK
    ═══════════════════════════════════════════════════════ */
 .code-block {
-  background: rgba(255, 255, 255, 0.7);
-  border: 1px solid rgba(139, 92, 246, 0.15);
-  border-radius: 24px;
+  background: rgba(11, 19, 38, 0.6);
+  border: 1px solid rgba(128, 131, 255, 0.12);
+  border-radius: 16px;
   padding: 1.5rem;
   font-family: var(--font-mono);
   font-size: 0.875rem;
   line-height: 1.7;
   overflow-x: auto;
   color: var(--text-secondary);
-  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
 }
 
 .code-block .keyword {
-  color: var(--primary);
+  color: var(--primary-light);
   font-weight: 600;
 }
 
 .code-block .string {
-  color: #0EA5E9;
+  color: var(--secondary);
 }
 
 .code-block .comment {
@@ -543,29 +543,39 @@ div {
 }
 
 .code-block .number {
-  color: #F43F5E;
+  color: var(--accent);
 }
 
 /* ═══════════════════════════════════════════════════════
    FEATURE ICON CONTAINER
    ═══════════════════════════════════════════════════════ */
 .icon-container {
-  width: 64px;
-  height: 64px;
-  border-radius: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(139, 92, 246, 0.15);
+  background: rgba(128, 131, 255, 0.08);
+  border: 1px solid rgba(128, 131, 255, 0.15);
   transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.08);
+  box-shadow: 0 4px 12px rgba(128, 131, 255, 0.06);
 }
 
 .glass-card:hover .icon-container {
   transform: scale(1.05);
-  background: white;
-  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.2);
+  background: rgba(128, 131, 255, 0.15);
+  box-shadow: 0 8px 24px rgba(128, 131, 255, 0.15);
+}
+
+/* Shimmer animation for data flow lines */
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s linear infinite;
 }
 
 /* ═══════════════════════════════════════════════════════

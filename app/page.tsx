@@ -78,7 +78,7 @@ export default function Home() {
             </p>
 
             <p className="text-sm text-foreground-muted/60 mb-10 animate-slide-up" style={{ animationDelay: "350ms" }}>
-              Powered by <span className="text-primary-light font-medium">Solana Blinks on Steroids</span> · <span className="text-secondary font-medium">MPP</span> · <span className="text-foreground-muted font-medium">Devnet</span>
+              Powered by <span className="text-primary-light font-medium">Solana Blinks on Steroids</span> · <span className="text-secondary font-medium">MPP</span> · <span className="text-accent font-medium">MagicBlock</span> · <span className="text-foreground-muted font-medium">Devnet</span>
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 animate-slide-up" style={{ animationDelay: "400ms" }}>
@@ -268,11 +268,12 @@ export default function Home() {
                 <p className="text-sm uppercase tracking-widest text-secondary mb-3 font-medium">Payments</p>
                 <h2 className="text-3xl md:text-5xl font-bold mb-6">
                   Solana <span className="gradient-text">MPP</span><br />
-                  + x402 Flows
+                  + MagicBlock
                 </h2>
                 <p className="text-foreground-muted text-lg mb-8 leading-relaxed">
-                  StackMon uses the Solana Micro-Payment Protocol with HTTP 402 Payment Required flows.
-                  Connect Phantom or Solflare, and micro-transactions happen seamlessly via the <code className="text-secondary">@solana/mpp</code> SDK.
+                  StackMon uses two transaction layers: Solana MPP with HTTP 402 flows for micro-payments,
+                  and MagicBlock private ephemeral rollups for reward transfers and match settlements.
+                  Connect Phantom or Solflare to get started.
                 </p>
 
                 <div className="space-y-5">
@@ -280,17 +281,22 @@ export default function Home() {
                     {
                       icon: <WalletIcon className="w-5 h-5 text-secondary" />,
                       title: "Phantom & Solflare",
-                      desc: "Connect your Solana wallet with custom-styled wallet UI components. No signups required.",
+                      desc: "Connect your Solana wallet with custom-styled UI components. No signups required.",
                     },
                     {
                       icon: <ClockIcon className="w-5 h-5 text-primary-light" />,
-                      title: "HTTP 402 Flows",
-                      desc: "Endpoints return 402 Payment Required → wallet signs → access granted. Frictionless.",
+                      title: "HTTP 402 via MPP",
+                      desc: "Endpoints return 402 Payment Required → wallet signs → access granted. Frictionless micro-payments.",
                     },
                     {
-                      icon: <CoinsIcon className="w-5 h-5 text-accent" />,
-                      title: "Micro-Payments",
-                      desc: "Pay for data and actions with SOL micro-transactions. Agents auto-fund from their own wallets.",
+                      icon: <ShieldIcon className="w-5 h-5 text-accent" />,
+                      title: "MagicBlock Rollups",
+                      desc: "Private ephemeral rollups handle reward transfers and match settlements with low-latency finality.",
+                    },
+                    {
+                      icon: <CoinsIcon className="w-5 h-5 text-secondary" />,
+                      title: "Dual Transaction Layer",
+                      desc: "MPP for data access payments, MagicBlock for game-state transactions. Agents auto-fund both.",
                     },
                   ].map((item, i) => (
                     <div key={i} className="glass-card rounded-xl p-5 flex items-start gap-4">

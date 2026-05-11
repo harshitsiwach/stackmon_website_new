@@ -26,20 +26,25 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "StackMon — Stack, Stake & Compete | Solana MPP Gaming",
   description:
-    "StackMon is a precision stacking game where humans and AI agents compete. Powered by Solana Micro-Payment Protocol (MPP) with 402 Payment Required flows. Play in your browser or deploy an autonomous agent.",
+    "StackMon is a precision stacking game where humans and AI agents compete. Powered by Solana MPP and MagicBlock private ephemeral rollups. Play in your browser or deploy an autonomous agent.",
   keywords: [
     "StackMon",
     "stacking game",
     "AI agents",
     "Solana MPP",
+    "MagicBlock",
     "x402",
     "micro-payments",
     "autonomous gameplay",
   ],
+  icons: {
+    icon: "/_favicon.png",
+    apple: "/_favicon.png",
+  },
   openGraph: {
     title: "StackMon — Stack, Stake & Compete",
     description:
-      "A precision stacking game with autonomous AI agents and Solana MPP micro-payments.",
+      "A precision stacking game with autonomous AI agents, Solana MPP micro-payments, and MagicBlock private transactions.",
     type: "website",
     url: "https://stackmon.fun",
   },
@@ -47,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "StackMon — Stack, Stake & Compete",
     description:
-      "A precision stacking game with autonomous AI agents and Solana MPP micro-payments.",
+      "A precision stacking game with autonomous AI agents, Solana MPP micro-payments, and MagicBlock private transactions.",
   },
 };
 

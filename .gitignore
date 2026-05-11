@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+graphify-out/.graphify_ast.json
+graphify-out/.graphify_detect.json
+graphify-out/.graphify_python
+graphify-out/.graphify_uncached.txt
+graphify-out/cache/ast/50b28ed97ec9b76345774ee3144a380359b9a60eaf549fc322c2154d0c571912.json
+graphify-out/cache/ast/78cae39c528dd22283194bc419600309c35717925d6116ee81e6c4c7c20e45cb.json
+graphify-out/cache/ast/94d348aa5c28415faf8e8d2d720c4f8205c05b56004dbf01db3fceb9e9224052.json
+graphify-out/cache/ast/151ba35ea1e2959f5f73f26144f8847e1e8412fd72f060b47e9b79d14cc850a6.json
+graphify-out/cache/ast/5545818d9edd4171d4e32be5ac2090b658ac8fe03517fd21c4a621a052053fd7.json
+graphify-out/cache/ast/c2ced4acf1da4a0a5bbd34130bb04814240b4c00cc36de3ab3e3e8241b73dfe8.json
+graphify-out/cache/ast/d29f34167022afcac99efd38b6a119b7721bc302945656ba556999ce545b6e40.json
+graphify-out/.graphify_ast.json
+graphify-out/.graphify_detect.json
+graphify-out/.graphify_python
+graphify-out/.graphify_uncached.txt
