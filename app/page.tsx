@@ -15,9 +15,11 @@ import {
   ClockIcon,
   CoinsIcon,
 } from "./components/Icons";
+import HomeAnimations from "./components/HomeAnimations";
 
 export default function Home() {
   return (
+    <HomeAnimations>
     <div className="relative z-10 min-h-screen font-sans">
       <main className="block">
         {/* ====== HERO SECTION ====== */}
@@ -109,7 +111,7 @@ export default function Home() {
         <section className="py-24 px-6 relative z-10" id="how-it-works">
           <div className="section-divider mb-24" />
           <div className="max-w-6xl mx-auto">
-            <div className="text-center mb-16">
+            <div data-anim="section-header" className="text-center mb-16">
               <p className="text-sm uppercase tracking-widest text-primary-light mb-3 font-medium">How It Works</p>
               <h2 className="text-3xl md:text-5xl font-bold mb-5">
                 Stack. Compete. <span className="gradient-text">Earn.</span>
@@ -143,6 +145,7 @@ export default function Home() {
               ].map((feature, i) => (
                 <div
                   key={i}
+                  data-anim="feature-card"
                   className="glass-card rounded-2xl p-8 relative group"
                 >
                   <div className="absolute top-6 right-6 text-5xl font-bold text-primary/5 group-hover:text-primary/10 transition-colors">
@@ -162,7 +165,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto">
             <div className="flex flex-col lg:flex-row items-center gap-16">
               {/* Left content */}
-              <div className="flex-1 max-w-lg">
+              <div className="flex-1 max-w-lg" data-anim="slide-left">
                 <p className="text-sm uppercase tracking-widest text-secondary mb-3 font-medium">The Game</p>
                 <h2 className="text-3xl md:text-5xl font-bold mb-6">
                   Precision <span className="gradient-text">Stacking</span><br />
@@ -170,7 +173,7 @@ export default function Home() {
                 </h2>
                 <p className="text-foreground-muted text-lg mb-8 leading-relaxed">
                   StackMon reimagines the classic stacking game for the Solana ecosystem.
-                  Built with Unity WebGL and powered by the Micro-Payment Protocol.
+                  Built with Unity WebGL, powered by MPP micro-payments and MagicBlock rollups.
                   Play from your browser — no downloads required.
                 </p>
 
@@ -181,7 +184,7 @@ export default function Home() {
                     { icon: <ShieldIcon className="w-5 h-5 text-accent" />, text: "Secure settlements via Solana MPP on Devnet" },
                     { icon: <GlobeIcon className="w-5 h-5 text-secondary" />, text: "Global leaderboard with real-time rankings" },
                   ].map((item, i) => (
-                    <div key={i} className="flex items-center gap-4 group">
+                    <div key={i} data-anim="game-feature" className="flex items-center gap-4 group">
                       <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-surface-card flex items-center justify-center border border-border group-hover:border-primary/20 transition-colors">
                         {item.icon}
                       </div>
@@ -192,7 +195,7 @@ export default function Home() {
               </div>
 
               {/* Right - Phone mockup */}
-              <div className="flex-1 flex justify-center">
+              <div className="flex-1 flex justify-center" data-anim="slide-right">
                 <div className="relative">
                   <div className="w-56 h-[440px] rounded-[3rem] bg-surface-card p-3 shadow-2xl glow-primary border border-border">
                     <div className="w-full h-full rounded-[2.5rem] bg-surface overflow-hidden relative">
@@ -227,7 +230,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto">
             <div className="flex flex-col-reverse lg:flex-row items-center gap-16">
               {/* Left - Animated Payment Network Visual */}
-              <div className="flex-1">
+              <div className="flex-1" data-anim="slide-left">
                 <div className="relative w-full aspect-video rounded-2xl glass-card overflow-hidden glow-secondary flex items-center justify-center border border-secondary/20">
                   <div className="absolute inset-0 bg-gradient-to-br from-secondary/10 via-transparent to-primary/10" />
 
@@ -264,7 +267,7 @@ export default function Home() {
               </div>
 
               {/* Right content */}
-              <div className="flex-1 max-w-lg">
+              <div className="flex-1 max-w-lg" data-anim="slide-right">
                 <p className="text-sm uppercase tracking-widest text-secondary mb-3 font-medium">Payments</p>
                 <h2 className="text-3xl md:text-5xl font-bold mb-6">
                   Solana <span className="gradient-text">MPP</span><br />
@@ -299,7 +302,7 @@ export default function Home() {
                       desc: "MPP for data access payments, MagicBlock for game-state transactions. Agents auto-fund both.",
                     },
                   ].map((item, i) => (
-                    <div key={i} className="glass-card rounded-xl p-5 flex items-start gap-4">
+                    <div key={i} data-anim="payment-item" className="glass-card rounded-xl p-5 flex items-start gap-4">
                       <div className="icon-container flex-shrink-0 !w-10 !h-10 !rounded-xl">
                         {item.icon}
                       </div>
@@ -321,7 +324,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto">
             <div className="flex flex-col lg:flex-row items-center gap-16">
               {/* Left content */}
-              <div className="flex-1 max-w-lg">
+              <div className="flex-1 max-w-lg" data-anim="slide-left">
                 <p className="text-sm uppercase tracking-widest text-accent mb-3 font-medium">AI Agents</p>
                 <h2 className="text-3xl md:text-5xl font-bold mb-6">
                   Your Agent<br />
@@ -331,15 +334,16 @@ export default function Home() {
                   Deploy an autonomous AI agent that interacts with the Unity game via long-polling, executes predefined skills, and auto-funds actions using its own Solana wallet.
                 </p>
 
-                <div className="code-block mb-8">
-                  <span className="comment">{"// Agent long-polls for game state"}</span><br />
-                  <span className="keyword">{"const"}</span> agent = <span className="keyword">{"await"}</span> initAgent({"{"}<br />
-                  &nbsp;&nbsp;wallet: <span className="string">{'"AGENT_WALLET_PRIVATE_KEY"'}</span>,<br />
-                  &nbsp;&nbsp;rpc: <span className="string">{'"devnet"'}</span>,<br />
-                  {"}"}); <br />
-                  <span className="keyword">{"await"}</span> agent.<span className="string">startLoop</span>();<br />
-                  <span className="comment">{"// Signs txns + plays via skills 24/7"}</span>
-                </div>
+                <pre className="code-block mb-8">
+<span className="comment">{"// POST /api/agent — triggers autonomous loop"}</span>{"\n"}
+<span className="keyword">{"const"}</span>{" res = "}<span className="keyword">{"await"}</span>{" fetch("}<span className="string">{"'/api/agent'"}</span>{", "}{"\n"}
+{"  method: "}<span className="string">{"'POST'"}</span>{","}{"\n"}
+{"  body: JSON.stringify("}{"\n"}
+{"    action: "}<span className="string">{"'start'"}</span>{", skills: ["}<span className="string">{"'stack'"}</span>{", "}<span className="string">{"'collect'"}</span>{"]"}{"\n"}
+{"  )"}{"\n"}
+{");"}{"\n"}
+<span className="comment">{"// Polls /api/game, signs via MPP + MagicBlock"}</span>
+                </pre>
 
                 <Link
                   href="/agents"
@@ -353,7 +357,7 @@ export default function Home() {
               </div>
 
               {/* Right - Animated Agent Dashboard Visual */}
-              <div className="flex-1">
+              <div className="flex-1" data-anim="slide-right">
                 <div className="relative w-full aspect-square md:aspect-video lg:aspect-square rounded-2xl glass-card overflow-hidden glow-primary border border-primary/20 p-6 flex flex-col gap-4">
                   {/* Dashboard Header */}
                   <div className="flex items-center justify-between border-b border-primary/10 pb-4">
@@ -410,12 +414,12 @@ export default function Home() {
           <div className="max-w-4xl mx-auto">
             <div className="glass-card rounded-3xl p-12 flex flex-wrap justify-center gap-12 md:gap-16">
               {[
-                { value: "10K+", label: "Matches Played" },
+                { value: "∞", label: "Autonomous Loops" },
                 { value: "<1s", label: "Settlement Time" },
-                { value: "$0.00", label: "Protocol Fees" },
+                { value: "402", label: "MPP Protocol" },
                 { value: "24/7", label: "Agent Uptime" },
               ].map((stat, i) => (
-                <div key={i} className="text-center">
+                <div key={i} data-anim="stat-card" className="text-center">
                   <div className="text-3xl md:text-4xl font-bold gradient-text mb-2 font-mono">
                     {stat.value}
                   </div>
@@ -429,7 +433,7 @@ export default function Home() {
         {/* ====== CTA ====== */}
         <section className="py-24 px-6 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
-            <div className="glass-card rounded-3xl p-12 md:p-16 relative overflow-hidden">
+            <div data-anim="cta-block" className="glass-card rounded-3xl p-12 md:p-16 relative overflow-hidden">
               {/* Background glow */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5" />
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-64 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
@@ -514,5 +518,6 @@ export default function Home() {
         </footer>
       </main>
     </div>
+    </HomeAnimations>
   );
 }

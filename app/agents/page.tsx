@@ -288,12 +288,17 @@ export default function AgentsPage() {
 
                 {/* Code example */}
                 <div className="code-block mb-6">
-                  <span className="comment">{`// agent-mpp.ts — payment flow`}</span><br />
+                  <span className="comment">{`// Dual-layer transaction handling`}</span><br />
                   <span className="keyword">if</span> (res.status === <span className="number">402</span>) {"{"}<br />
+                  &nbsp;&nbsp;<span className="comment">{`// MPP micro-payment flow`}</span><br />
                   &nbsp;&nbsp;<span className="keyword">const</span> tx = <span className="keyword">await</span> mpp.<span className="string">createPayment</span>(res);<br />
                   &nbsp;&nbsp;<span className="keyword">await</span> wallet.<span className="string">signAndSend</span>(tx);<br />
-                  &nbsp;&nbsp;<span className="keyword">return</span> <span className="keyword">await</span> <span className="string">fetch</span>(url); <span className="comment">{`// retry`}</span><br />
-                  {"}"}
+                  {"}"}<br />
+                  <span className="comment">{`// MagicBlock private rollup`}</span><br />
+                  <span className="keyword">await</span> magicblock.<span className="string">submitAction</span>({"{"}<br />
+                  &nbsp;&nbsp;type: <span className="string">{'"reward_transfer"'}</span>,<br />
+                  &nbsp;&nbsp;player: session.<span className="string">publicKey</span><br />
+                  {"}"});
                 </div>
 
                 <div className="space-y-3">
