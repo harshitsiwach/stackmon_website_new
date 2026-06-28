@@ -273,26 +273,11 @@ export default function TileStackSection() {
             <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-[#8B5CF6] via-[#B88CFF] to-[#5FD4FF]" />
 
             <div className="ts-card-details space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="text-xs uppercase tracking-widest text-foreground-muted">StackMon Pay</span>
-                <div className="flex gap-1">
-                  <div className="w-6 h-4 rounded-sm bg-gradient-to-r from-[#86F7E8] to-[#5FD4FF]" />
-                  <div className="w-6 h-4 rounded-sm bg-gradient-to-r from-[#8B5CF6] to-[#B88CFF]" />
-                </div>
-              </div>
-              <div>
-                <div className="text-lg md:text-xl font-mono font-bold text-foreground tracking-wider">
-                  •••• •••• •••• 4242
-                </div>
-              </div>
-              <div className="flex justify-between text-xs text-foreground-muted">
-                <div>
-                  <div className="text-[10px] uppercase tracking-wider mb-0.5">Amount</div>
-                  <div className="text-secondary font-bold text-base">0.05 SOL</div>
-                </div>
-                <div>
-                  <div className="text-[10px] uppercase tracking-wider mb-0.5">Network</div>
-                  <div className="text-primary-light font-medium text-base">Devnet</div>
+              <div className="flex items-center justify-center py-4">
+                <div className="text-center">
+                  <div className="text-xs uppercase tracking-widest text-foreground-muted mb-3">Powered by</div>
+                  <div className="text-xl md:text-2xl font-bold gradient-text mb-1">Private Payments</div>
+                  <div className="text-sm text-foreground-muted">by <span className="text-primary-light font-semibold">MagicBlock</span></div>
                 </div>
               </div>
             </div>

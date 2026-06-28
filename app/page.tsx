@@ -144,7 +144,7 @@ export default function Home() {
                   },
                   {
                     icon: <CpuIcon className="w-6 h-6 text-accent" />,
-                    title: "Deploy Your Agent",
+                    title: "Let Agent Play",
                     desc: "Can't play right now? Deploy an autonomous AI agent that plays via long-polling, signs Solana transactions, and competes 24/7 on your behalf.",
                     step: "03",
                   },
@@ -159,7 +159,7 @@ export default function Home() {
                     </div>
                     <div className="icon-container mb-5">{feature.icon}</div>
                     <h3 className="text-xl font-semibold mb-3 text-foreground">{feature.title}</h3>
-                    <p className="text-foreground-muted leading-relaxed">{feature.desc}</p>
+
                   </div>
                 ))}
               </div>
@@ -186,9 +186,9 @@ export default function Home() {
                   <div className="space-y-4">
                     {[
                       { icon: <BoltIcon className="w-5 h-5 text-secondary" />, text: "Instant browser-based gameplay — no installs" },
-                      { icon: <SparklesIcon className="w-5 h-5 text-primary-light" />, text: "Beautiful visuals with smooth 60fps performance" },
+
                       { icon: <ShieldIcon className="w-5 h-5 text-accent" />, text: "Secure settlements via Solana MPP on Devnet" },
-                      { icon: <GlobeIcon className="w-5 h-5 text-secondary" />, text: "Global leaderboard with real-time rankings" },
+
                     ].map((item, i) => (
                       <div key={i} data-anim="game-feature" className="flex items-center gap-4 group">
                         <div className="flex-shrink-0 w-10 h-10 rounded-xl bg-surface-card flex items-center justify-center border border-border group-hover:border-primary/20 transition-colors">
@@ -341,19 +341,10 @@ export default function Home() {
                     <span className="gradient-text">Plays For You</span>
                   </h2>
                   <p className="text-foreground-muted text-lg mb-8 leading-relaxed">
-                    Deploy an autonomous AI agent that interacts with the Unity game via long-polling, executes predefined skills, and auto-funds actions using its own Solana wallet.
+                    AI agent that interacts with the Unity game via long-polling, executes predefined skills, and auto-funds actions using its own Solana wallet.
                   </p>
 
-                  <pre className="code-block mb-8">
-                    <span className="comment">{"// POST /api/agent — triggers autonomous loop"}</span>{"\n"}
-                    <span className="keyword">{"const"}</span>{" res = "}<span className="keyword">{"await"}</span>{" fetch("}<span className="string">{"'/api/agent'"}</span>{", "}{"\n"}
-                    {"  method: "}<span className="string">{"'POST'"}</span>{","}{"\n"}
-                    {"  body: JSON.stringify("}{"\n"}
-                    {"    action: "}<span className="string">{"'start'"}</span>{", skills: ["}<span className="string">{"'stack'"}</span>{", "}<span className="string">{"'collect'"}</span>{"]"}{"\n"}
-                    {"  )"}{"\n"}
-                    {");"}{"\n"}
-                    <span className="comment">{"// Polls /api/game, signs via MPP + MagicBlock"}</span>
-                  </pre>
+
 
                   <Link
                     href="/agents"
@@ -518,13 +509,7 @@ export default function Home() {
               </div>
 
               <div className="section-divider mb-6" />
-              <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-                <div className="text-sm text-foreground-muted/50">© 2025 StackMon. All rights reserved.</div>
-                <div className="flex gap-6">
-                  <a href="#" className="text-sm text-foreground-muted/50 hover:text-foreground-muted transition-colors">Privacy</a>
-                  <a href="#" className="text-sm text-foreground-muted/50 hover:text-foreground-muted transition-colors">Terms</a>
-                </div>
-              </div>
+
             </div>
           </footer>
         </main>
